@@ -43,5 +43,5 @@ If you use this application, please cite it using the "Cite this repository" abo
 
 ## Contribution
 I am always welcome to your contributions. Open an issue and/or open a PR accordingly.
-This system is designed and the central unit is developed by Amir Karimi (@amirimi).
+This system is designed and the central unit is developed by [Amir Karimi](https://amirkarimi.org) (@amirimi).
 
